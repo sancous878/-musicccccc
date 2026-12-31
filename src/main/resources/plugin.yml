@@ -1,0 +1,13 @@
+name: MusicDisc
+version: '1.0'
+main: me.musicdisc.MusicDiscPlugin
+api-version: '1.21.4'
+depend: [voicechat]
+commands:
+  disc:
+    description: Записать музыку на пластинку
+    usage: "/disc <ссылка на mp3/wav> или /disc clear"
+    permission: musicdisc.use
+permissions:
+  musicdisc.use:
+    default: true
